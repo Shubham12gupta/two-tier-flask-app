@@ -1,0 +1,27 @@
+body {
+    background: #f5f7fa;
+    font-family: "Poppins", sans-serif;
+  }
+  .navbar {
+    background: #3549f5 !important;
+  }
+  .navbar-brand {
+    font-weight: 700;
+    color: #fff !important;
+  }
+  .card {
+    border-radius: 12px;
+    box-shadow: 0px 2px 12px rgba(0,0,0,0.08);
+  }
+  .btn-primary {
+    background: #2e3cff;
+    border-radius: 8px;
+    border: none;
+  }
+  .badge {
+    font-size: 0.8rem;
+  }
+  .table th {
+    background: #e7ebff;
+  }
+  

@@ -1,0 +1,34 @@
+version: '3.8'
+services:
+  db:
+    image: mysql:8.0
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: resume_ai
+    volumes:
+      - db_data:/var/lib/mysql
+    ports:
+      - "3306:3306"
+
+  web:
+    build: .
+    restart: unless-stopped
+    environment:
+      DB_HOST: db
+      DB_PORT: 3306
+      DB_USER: root
+      DB_PASSWORD: rootpassword
+      DB_NAME: resume_ai
+      SECRET_KEY: supersecretkey
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./resumes:/app/resumes
+      - ./templates:/app/templates
+      - ./static:/app/static
+    depends_on:
+      - db
+
+volumes:
+  db_data:
