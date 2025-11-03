@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Flask==2.2.5
 mysql-connector-python==8.1.0
 PyPDF2==3.0.1
@@ -5,3 +6,9 @@ python-docx==0.8.11
 spacy==3.6.0
 docx2txt==0.8
 Werkzeug==2.2.3
+=======
+Flask==2.0.1
+Flask-MySQLdb==0.2.0
+requests==2.26.0
+Werkzeug==2.2.2
+>>>>>>> e99d28ad3ede3dc3b981fb8b5b7119ad3b827e13
